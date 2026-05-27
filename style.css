@@ -1,0 +1,192 @@
+* {
+      margin: 0;
+        padding: 0;
+          box-sizing: border-box;
+          }
+
+          body {
+            min-height: 100vh;
+              display: flex;
+                justify-content: center;
+                  align-items: center;
+                    background: linear-gradient(135deg, #eceff1, #cfd8dc, #b0bec5);
+                      font-family: "Segoe UI", Tahoma, sans-serif;
+                        overflow: hidden;
+                        }
+
+                        .card {
+                          backdrop-filter: blur(20px);
+                            background: rgba(255, 255, 255, 0.18);
+                              border: 1px solid rgba(255, 255, 255, 0.3);
+                                border-radius: 26px;
+                                  padding: 40px 35px;
+                                    text-align: center;
+                                      width: 90%;
+                                        max-width: 420px;
+                                          box-shadow: 0 8px 35px rgba(0, 0, 0, 0.18);
+                                            animation: fadeIn 1s ease forwards;
+                                              transition: transform 0.35s ease, box-shadow 0.35s ease;
+                                              }
+
+                                              .card:hover {
+                                                transform: translateY(-6px) scale(1.02);
+                                                  box-shadow: 0 12px 45px rgba(0, 0, 0, 0.25);
+                                                  }
+
+                                                  .card h1 {
+                                                    font-size: 1.8rem;
+                                                      color: #222;
+                                                        margin-bottom: 10px;
+                                                          letter-spacing: 1px;
+                                                          }
+
+                                                          .card .intro {
+                                                            font-size: 1.05rem;
+                                                              color: #333;
+                                                                margin-bottom: 30px;
+                                                                  line-height: 1.5;
+                                                                  }
+
+                                                                  .btn-container {
+                                                                    display: flex;
+                                                                      flex-direction: column;
+                                                                        gap: 16px;
+                                                                        }
+
+                                                                        .contact-btn {
+                                                                          position: relative;
+                                                                            overflow: hidden;
+                                                                              border: none;
+                                                                                border-radius: 16px;
+                                                                                  padding: 16px 20px;
+                                                                                    font-size: 1rem;
+                                                                                      color: #fff;
+                                                                                        background: #222;
+                                                                                          cursor: pointer;
+                                                                                            display: flex;
+                                                                                              align-items: center;
+                                                                                                justify-content: center;
+                                                                                                  gap: 12px;
+                                                                                                    font-weight: 600;
+                                                                                                      opacity: 0;
+                                                                                                        animation: fadeUp 0.8s forwards;
+                                                                                                          transition: transform 0.25s ease, filter 0.25s ease, box-shadow 0.25s ease;
+                                                                                                          }
+
+                                                                                                          .contact-btn i {
+                                                                                                            font-size: 1.2rem;
+                                                                                                            }
+
+                                                                                                            .contact-btn:hover {
+                                                                                                              transform: translateY(-4px) scale(1.05);
+                                                                                                                filter: brightness(1.1);
+                                                                                                                  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+                                                                                                                  }
+
+                                                                                                                  .contact-btn::after {
+                                                                                                                    content: "";
+                                                                                                                      position: absolute;
+                                                                                                                        top: 0;
+                                                                                                                          left: -75%;
+                                                                                                                            width: 50%;
+                                                                                                                              height: 100%;
+                                                                                                                                background: rgba(255, 255, 255, 0.35);
+                                                                                                                                  transform: skewX(-20deg);
+                                                                                                                                    transition: 0.5s;
+                                                                                                                                    }
+
+                                                                                                                                    .contact-btn:hover::after {
+                                                                                                                                      left: 130%;
+                                                                                                                                      }
+
+                                                                                                                                      /* Hover colors */
+                                                                                                                                      .facebook:hover {
+                                                                                                                                        background: #1877f2;
+                                                                                                                                          color: #fff;
+                                                                                                                                            box-shadow: 0 4px 10px rgba(24, 119, 242, 0.4);
+                                                                                                                                            }
+
+                                                                                                                                            .tiktok:hover {
+                                                                                                                                              background: #010101;
+                                                                                                                                                color: #fff;
+                                                                                                                                                  box-shadow: 0 4px 10px rgba(1, 1, 1, 0.4);
+                                                                                                                                                  }
+
+                                                                                                                                                  .zalo:hover {
+                                                                                                                                                    background: #0068ff;
+                                                                                                                                                      color: #fff;
+                                                                                                                                                        box-shadow: 0 4px 10px rgba(0, 104, 255, 0.4);
+                                                                                                                                                        }
+
+                                                                                                                                                        .telegram:hover {
+                                                                                                                                                          background: #229ed9;
+                                                                                                                                                            color: #fff;
+                                                                                                                                                              box-shadow: 0 4px 10px rgba(34, 158, 217, 0.4);
+                                                                                                                                                              }
+
+                                                                                                                                                              .github:hover {
+                                                                                                                                                                background: #181717;
+                                                                                                                                                                  color: #fff;
+                                                                                                                                                                    box-shadow: 0 4px 10px rgba(24, 23, 23, 0.4);
+                                                                                                                                                                    }
+
+                                                                                                                                                                    /* ✅ Web Share Code - theo flow cũ: chỉ đổi màu khi hover */
+                                                                                                                                                                    .website:hover {
+                                                                                                                                                                      background: #0d6efd;
+                                                                                                                                                                        color: #fff;
+                                                                                                                                                                          box-shadow: 0 4px 10px rgba(13, 110, 253, 0.4);
+                                                                                                                                                                          }
+
+                                                                                                                                                                          /* Animation delay */
+                                                                                                                                                                          .contact-btn:nth-child(1) { animation-delay: 0.2s; }
+                                                                                                                                                                          .contact-btn:nth-child(2) { animation-delay: 0.4s; }
+                                                                                                                                                                          .contact-btn:nth-child(3) { animation-delay: 0.6s; }
+                                                                                                                                                                          .contact-btn:nth-child(4) { animation-delay: 0.8s; }
+                                                                                                                                                                          .contact-btn:nth-child(5) { animation-delay: 1s; }
+                                                                                                                                                                          .contact-btn:nth-child(6) { animation-delay: 1.2s; } /* ✅ thêm cho Web */
+
+                                                                                                                                                                          #musicBtn {
+                                                                                                                                                                            position: fixed;
+                                                                                                                                                                              bottom: 25px;
+                                                                                                                                                                                right: 25px;
+                                                                                                                                                                                  width: 50px;
+                                                                                                                                                                                    height: 50px;
+                                                                                                                                                                                      border: none;
+                                                                                                                                                                                        border-radius: 50%;
+                                                                                                                                                                                          background: rgba(34, 34, 34, 0.85);
+                                                                                                                                                                                            color: #fff;
+                                                                                                                                                                                              font-size: 1.3rem;
+                                                                                                                                                                                                cursor: pointer;
+                                                                                                                                                                                                  backdrop-filter: blur(12px);
+                                                                                                                                                                                                    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.3);
+                                                                                                                                                                                                      transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+                                                                                                                                                                                                        opacity: 0;
+                                                                                                                                                                                                          animation: fadeIn 1s forwards;
+                                                                                                                                                                                                            animation-delay: 1s;
+                                                                                                                                                                                                            }
+
+                                                                                                                                                                                                            #musicBtn:hover {
+                                                                                                                                                                                                              background: #555;
+                                                                                                                                                                                                                transform: scale(1.12) rotate(10deg);
+                                                                                                                                                                                                                  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+                                                                                                                                                                                                                  }
+
+                                                                                                                                                                                                                  @keyframes fadeIn {
+                                                                                                                                                                                                                    from { opacity: 0; transform: scale(0.95); }
+                                                                                                                                                                                                                      to   { opacity: 1; transform: scale(1); }
+                                                                                                                                                                                                                      }
+
+                                                                                                                                                                                                                      @keyframes fadeUp {
+                                                                                                                                                                                                                        from { opacity: 0; transform: translateY(25px); }
+                                                                                                                                                                                                                          to   { opacity: 1; transform: translateY(0); }
+                                                                                                                                                                                                                          }
+
+                                                                                                                                                                                                                          @media (max-width: 450px) {
+                                                                                                                                                                                                                            .card {
+                                                                                                                                                                                                                                padding: 30px 20px;
+                                                                                                                                                                                                                                  }
+                                                                                                                                                                                                                                    .contact-btn {
+                                                                                                                                                                                                                                        font-size: 0.95rem;
+                                                                                                                                                                                                                                          }
+                                                                                                                                                                                                                                          }
+}
